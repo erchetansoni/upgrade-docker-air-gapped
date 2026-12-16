@@ -1,0 +1,4 @@
+# Ignore offline .deb binaries and runtime logs/backups placed here
+*.deb
+*.log
+docker-upgrade-backup-*/
